@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/*.js": {
+      "memory": 1024,
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    { "src": "/sucesso", "dest": "/public/sucesso.html" },
+    { "src": "/falha", "dest": "/public/falha.html" },
+    { "src": "/pendente", "dest": "/public/pendente.html" },
+    { "src": "/admin", "dest": "/public/admin/index.html" }
+  ]
+}

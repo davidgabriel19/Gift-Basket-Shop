@@ -1,0 +1,17 @@
+{
+  "name": "gift-basket-shop",
+  "version": "1.0.0",
+  "description": "Full-stack gift basket storefront with custom basket builder, admin dashboard, and payment integration.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "mercadopago": "^2.0.15",
+    "resend": "^3.2.0"
+  }
+}
